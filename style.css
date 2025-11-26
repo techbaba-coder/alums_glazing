@@ -5,7 +5,7 @@
       color: #333;
     }
     header,footer {
-      background:linear-gradient(90deg, #ff0909, #14395a, #b2d9ff);
+      background:linear-gradient(90deg, #FFC0CB, #14395a, #b2d9ff);
       ;
       color: white;
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
